@@ -1,6 +1,6 @@
 interface:
   display_name: "星河视觉-Framework-PPT"
-  short_description: "复用六张专业汇报参考图的密集图文、模块分区与闭环排版框架，配色随任务变化。"
+  short_description: "以密集图文、模块分区和闭环逻辑制作汇报页，支持不同主体结构与任务配色。"
   icon_large: "./assets/preview.png"
   default_prompt: "使用 $artifact-template-dense-modular-report，把我提供的材料排成图文充实、主次清楚的模块化汇报页，配色继承本次底版。"
 policy:

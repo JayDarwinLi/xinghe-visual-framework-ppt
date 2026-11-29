@@ -18,7 +18,7 @@ Xinghe Visual Framework PPT：用于专业汇报、培训总结、技术流程�
 
 ## 安装到本机 Codex
 
-1. 下载 [技能压缩包](dist/xinghe-visual-framework-ppt-v1.0.0.zip)。
+1. 下载 [最新版技能压缩包 v1.1.0](dist/xinghe-visual-framework-ppt-v1.1.0.zip)。
 2. 解压后，将 `artifact-template-dense-modular-report` 文件夹放入本机的 Codex 个人技能目录：`~/.codex/skills/`。如果设置过 `CODEX_HOME`，使用该目录下的 `skills/`。
 3. 如果已有同名文件夹，先保留原版本，再按自己的需要更新；不要将文件夹重复嵌套。
 
@@ -36,11 +36,38 @@ Xinghe Visual Framework PPT：用于专业汇报、培训总结、技术流程�
 
 请同时说明主题、内容材料、配色、页面尺寸，以及需要 PNG 还是可编辑 PPTX。不同输出格式由当前环境可用的图像或演示文稿工作流完成。
 
-## 红色系示范
+## 多结构 × 多配色示范
+
+四张新示范分别使用三栏主流程、三阶段学习路径、成果证据拼图、中心协作闭环；配色也各不相同。同一套字体层级与组件语言，可以支持不同的信息结构。
+
+![四种结构与配色示范总览](docs/examples/layout-color-overview.png)
+
+| 完整示范 | 主体结构 | 可用于 |
+| --- | --- | --- |
+| [海军蓝·三栏主流程](assets/demos/navy-process.png) | 左侧问题、中部主流程、右侧保障 | 流程优化、系统介绍 |
+| [翡翠绿·三阶段学习路径](assets/demos/jade-learning.png) | 横向阶段递进，突出任务实践 | 培训计划、成长路径 |
+| [琥珀橙·成果证据拼图](assets/demos/amber-evidence.png) | 成果概览、宽幅证据图组、解释栏 | 项目复盘、成果推广 |
+| [石墨金·中心协作闭环](assets/demos/graphite-hub.png) | 中心原则、四周职责、运行回路 | 协作机制、责任管理 |
+
+查看 [结构说明、色彩角色与调用提示](references/demo-gallery.md)。结构与配色可以交叉组合，示范不规定主题必须使用哪一种颜色。所有新示范的文案与场景均为示意，图片为 AI 生成。
+
+<details>
+<summary>已有红色系示范：新员工培养</summary>
 
 下面以“新员工培养”为随机示范主题，展示同一框架更换主色后的效果。内容与场景均为示意。
 
 ![红色系模块化汇报示范](docs/examples/red-demo.png)
+
+</details>
+
+## 请求多个方案
+
+```text
+使用“星河视觉-Framework-PPT”，根据我的材料做四种方案。
+每种方案采用不同的主体结构与色系，先说明阅读路径和主焦点。
+沿用统一的字体层级、短标签、图文解释和收束带，保持内容充实。
+不要仅在同一版式上更换颜色。
+```
 
 ## 文件说明
 
@@ -48,10 +75,17 @@ Xinghe Visual Framework PPT：用于专业汇报、培训总结、技术流程�
 | --- | --- |
 | `SKILL.md` | 技能入口、适用范围与工作流程 |
 | `references/layout-framework.md` | 风格提炼、尺寸节奏与五类版式配方 |
+| `references/demo-gallery.md` | 四种新增结构、配色参数与调用提示 |
+| `references/demo-generation-prompts.json` | 本次示范的完整生成简报与文案 |
 | `agents/openai.yaml` | 显示名称与默认调用提示 |
 | `artifact-template.json` | 参考图及预览的模板元数据 |
-| `assets/` | 六张完整参考图、预览与版式总览 |
+| `assets/` | 六张完整参考图、预览、版式总览与四张新增示范 |
 | `dist/` | 可直接下载和解压安装的技能包 |
+
+## 更新记录
+
+- **v1.1.0（2026-11-30）：**增加四张不同结构与色系的示范、示例总览、结构与配色选择指南；技能说明补充多方案的结构差异要求。原始六张参考图和技术标识保持不变。
+- **v1.0.0：**六张原始参考、五类版式配方与红色随机示范。
 
 ## 参考资料的使用边界
 

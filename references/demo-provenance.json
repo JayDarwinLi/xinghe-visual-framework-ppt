@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "createdDate": "2026-11-30",
+  "version": "1.1.0",
+  "generator": "built-in image_gen",
+  "promptSet": "demo-generation-prompts.json",
+  "canonicalReferenceChanged": false,
+  "examples": [
+    {
+      "id": "navy-process",
+      "name": "海军蓝 · 三栏主流程",
+      "retained": "assets/demos/navy-process.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1762628,
+      "sha256": "fccf28d2ddf023b2d112361ecc7a34c58747ae97b8e37ae5818e1763222d9b3c",
+      "contentStatus": "AI-generated illustrative slide; not a record of a real project"
+    },
+    {
+      "id": "jade-learning",
+      "name": "翡翠绿 · 三阶段学习路径",
+      "retained": "assets/demos/jade-learning.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1773513,
+      "sha256": "ae84c157db0689f4d37c7fea4e123dc7d667f475530f9576d551cf7cf343bb83",
+      "contentStatus": "AI-generated illustrative slide; not a record of a real project"
+    },
+    {
+      "id": "amber-evidence",
+      "name": "琥珀橙 · 成果证据拼图",
+      "retained": "assets/demos/amber-evidence.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1825933,
+      "sha256": "55d89b40959e9847765d28a2d1c1287a199a8f3897f8ea73dc9115e4f26b5454",
+      "contentStatus": "AI-generated illustrative slide; not a record of a real project"
+    },
+    {
+      "id": "graphite-hub",
+      "name": "石墨金 · 中心协作闭环",
+      "retained": "assets/demos/graphite-hub.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1705074,
+      "sha256": "fd9776c48f9daaa8b6df4afdf11016a6c864a7a9cf246b38825d0d8c0f49d656",
+      "contentStatus": "AI-generated illustrative slide; not a record of a real project"
+    }
+  ]
+}
