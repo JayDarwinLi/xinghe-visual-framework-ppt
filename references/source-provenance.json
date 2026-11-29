@@ -1,0 +1,48 @@
+{
+  "created": "2026-11-30",
+  "canonicalReference": "assets/reference.png",
+  "references": [
+    {
+      "retained": "assets/reference.png",
+      "width": 1673,
+      "height": 940,
+      "sha256": "9f33e0e121eb0a0a4df967421dbeea452c5bf9be13a17eb3bcc771fe35942c68",
+      "source_kind": "user-provided layout reference"
+    },
+    {
+      "retained": "assets/examples/02-spd-process.png",
+      "width": 1673,
+      "height": 940,
+      "sha256": "7282f33f5f0339c073de4c1cbe5ed282a454d917ae312272c5c42e39b1f0e6e1",
+      "source_kind": "user-provided layout reference"
+    },
+    {
+      "retained": "assets/examples/03-prevention-response.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "74f3c3bed449fe783c95c787468759473cc4732fceb72ff7009d816fba64e4ab",
+      "source_kind": "user-provided layout reference"
+    },
+    {
+      "retained": "assets/examples/04-assessment-action.png",
+      "width": 1673,
+      "height": 940,
+      "sha256": "5ec4e9ff11af8a0f4c8a8333afdb631ec4388d546d8c6a8c6181a0b9036b8824",
+      "source_kind": "user-provided layout reference"
+    },
+    {
+      "retained": "assets/examples/05-achievements.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "4f892fda26f15d527b651a1c19e5e6f76b3274853edece7876049647053c4bc7",
+      "source_kind": "user-provided layout reference"
+    },
+    {
+      "retained": "assets/examples/01-evidence-action.png",
+      "width": 1673,
+      "height": 940,
+      "sha256": "1e868d86fb85200397dd7eff19cab8fbc41a4312f0361f7159bb5aa0983e3d3d",
+      "source_kind": "user-provided layout reference"
+    }
+  ]
+}
