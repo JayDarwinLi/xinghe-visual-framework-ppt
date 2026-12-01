@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "createdDate": "2026-12-01",
+  "version": "1.2.0",
+  "generator": "built-in image_gen",
+  "promptSet": "advanced-generation-prompts.json",
+  "canonicalReferenceChanged": false,
+  "examples": [
+    {
+      "id": "midnight-bento",
+      "name": "极夜蓝青 · 主图网格",
+      "retained": "assets/demos/midnight-bento.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1836478,
+      "sha256": "5a702a663470534c76a1a3041e387b4c8fc1f843dc2e701275448b63942fdcca",
+      "contentStatus": "AI-generated illustrative slide; not a record of a real project"
+    },
+    {
+      "id": "burgundy-editorial",
+      "name": "奶油酒红 · 纵向编辑目录",
+      "retained": "assets/demos/burgundy-editorial.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1814758,
+      "sha256": "08665dd8b95e472ed5611e912d95bcfdf4bed90c0775203ed03aa51059546360",
+      "contentStatus": "AI-generated illustrative slide; not a record of a real project"
+    },
+    {
+      "id": "indigo-swimlane",
+      "name": "靛紫雾银 · 跨角色泳道",
+      "retained": "assets/demos/indigo-swimlane.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1697200,
+      "sha256": "3218dcfae69ace36931a4d81cface48aa079c1ad742124ea325c39192779d945",
+      "contentStatus": "AI-generated illustrative slide; not a record of a real project"
+    },
+    {
+      "id": "teal-copper-roadmap",
+      "name": "松石铜金 · 双轨推进路线",
+      "retained": "assets/demos/teal-copper-roadmap.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1699020,
+      "sha256": "949355d82336f31fff4186305ec975296c300a06856e555339416a21a81f1623",
+      "contentStatus": "AI-generated illustrative slide; not a record of a real project"
+    }
+  ]
+}

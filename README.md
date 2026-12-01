@@ -18,7 +18,7 @@ Xinghe Visual Framework PPT：用于专业汇报、培训总结、技术流程�
 
 ## 安装到本机 Codex
 
-1. 下载 [最新版技能压缩包 v1.1.0](dist/xinghe-visual-framework-ppt-v1.1.0.zip)。
+1. 下载 [最新版技能压缩包 v1.2.0](dist/xinghe-visual-framework-ppt-v1.2.0.zip)。
 2. 解压后，将 `artifact-template-dense-modular-report` 文件夹放入本机的 Codex 个人技能目录：`~/.codex/skills/`。如果设置过 `CODEX_HOME`，使用该目录下的 `skills/`。
 3. 如果已有同名文件夹，先保留原版本，再按自己的需要更新；不要将文件夹重复嵌套。
 
@@ -38,7 +38,24 @@ Xinghe Visual Framework PPT：用于专业汇报、培训总结、技术流程�
 
 ## 多结构 × 多配色示范
 
-四张新示范分别使用三栏主流程、三阶段学习路径、成果证据拼图、中心协作闭环；配色也各不相同。同一套字体层级与组件语言，可以支持不同的信息结构。
+### 新增进阶示范
+
+新增四组结构与色系：深色主图网格、纵向编辑目录、跨角色泳道矩阵、双轨推进路线。通过不同的阅读路径和图文组织方式扩展设计表现力，保持清楚的内容层级。
+
+![四组进阶结构与配色](docs/examples/advanced-overview.png)
+
+| 完整示范 | 主体结构 | 可用于 |
+| --- | --- | --- |
+| [极夜蓝青·主图网格](assets/demos/midnight-bento.png) | 大幅主图＋右侧递进卡片 | 创新实践、技术方案 |
+| [奶油酒红·纵向编辑目录](assets/demos/burgundy-editorial.png) | 编号索引＋纵向图文分节 | 年度复盘、专题总结 |
+| [靛紫雾银·跨角色泳道](assets/demos/indigo-swimlane.png) | 角色×阶段矩阵＋支撑侧栏 | 项目分工、协作流程 |
+| [松石铜金·双轨推进路线](assets/demos/teal-copper-roadmap.png) | 阶段横轴＋实践与能力双轨 | 能力进阶、实施规划 |
+
+查看 [进阶结构说明与调用提示](references/advanced-gallery.md)。
+
+### 基础示范
+
+四张基础示范分别使用三栏主流程、三阶段学习路径、成果证据拼图、中心协作闭环。同一套字体层级与组件语言，可以支持不同的信息结构。
 
 ![四种结构与配色示范总览](docs/examples/layout-color-overview.png)
 
@@ -77,13 +94,16 @@ Xinghe Visual Framework PPT：用于专业汇报、培训总结、技术流程�
 | `references/layout-framework.md` | 风格提炼、尺寸节奏与五类版式配方 |
 | `references/demo-gallery.md` | 四种新增结构、配色参数与调用提示 |
 | `references/demo-generation-prompts.json` | 本次示范的完整生成简报与文案 |
+| `references/advanced-gallery.md` | 进阶结构、配色与调用提示 |
+| `references/advanced-generation-prompts.json` | 四张进阶示范的完整生成简报与文案 |
 | `agents/openai.yaml` | 显示名称与默认调用提示 |
 | `artifact-template.json` | 参考图及预览的模板元数据 |
-| `assets/` | 六张完整参考图、预览、版式总览与四张新增示范 |
+| `assets/` | 六张完整参考图、预览、版式总览与持续扩充的结构示范 |
 | `dist/` | 可直接下载和解压安装的技能包 |
 
 ## 更新记录
 
+- **v1.2.0（2026-12-01）：**新增极夜蓝青、奶油酒红、靛紫雾银、松石铜金四组进阶示范，分别采用主图网格、纵向编辑目录、跨角色泳道和双轨推进路线；补充结构指南、生成简报与新版安装包。
 - **v1.1.0（2026-11-30）：**增加四张不同结构与色系的示范、示例总览、结构与配色选择指南；技能说明补充多方案的结构差异要求。原始六张参考图和技术标识保持不变。
 - **v1.0.0：**六张原始参考、五类版式配方与红色随机示范。
 
